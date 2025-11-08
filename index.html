@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SmartFit Wellness Centre</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- jQuery + jQuery Mobile CDN -->
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+    <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <!-- Custom CSS -->
+    <style>
+        body { 
+            background: #f6f8fa; 
+            font-family: Arial, sans-serif;
+        }
+
+        .page-title {
+            text-align: center;
+            margin-top: 10px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 14px;
+            color: #444;
+            margin-bottom: 20px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+        }
+
+        .service-card h2 {
+            margin: 0;
+            font-size: 18px;
+        }
+
+        .service-card p {
+            margin: 5px 0 0;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .contact-btn {
+            width: 85%;
+            margin: 8px auto;
+        }
+    </style>
+
+</head>
+<body>
+
+<!-- PAGE 1: HOME -->
+<div data-role="page" id="home">
+
+    <div data-role="header" data-position="fixed">
+        <h1>SmartFit Wellness Centre</h1>
+    </div>
+
+    <div data-role="content">
+        <p class="page-title">Welcome SmartFit Wellness Centre</p>
+        <p class="subtitle">Phone rosak jumpa kami</p>
+        <img src="https://createdigital.org.au/wp-content/uploads/2017/12/cracked-phone-screens.jpg" width="100%" style="border-radius:5px;">
+    </div>
+
+    <div data-role="footer" data-position="fixed">
+        <div data-role="navbar">
+            <ul>
+                <li><a href="#home" class="ui-btn-active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+
+<!-- PAGE 2: SERVICES -->
+<div data-role="page" id="services">
+
+    <div data-role="header" data-position="fixed">
+        <h1>SERVICES</h1>
+    </div>
+
+    <div data-role="content">
+
+        <div class="service-card">
+            <h2>LCD PHONE</h2>
+            <p>RM 150 / 350</p>
+        </div>
+
+        <div class="service-card">
+            <h2>BATTERY PHONE</h2>
+            <p>RM 150 / 250</p>
+        </div>
+
+        <div class="service-card">
+            <h2>BACK GLASS</h2>
+            <p>RM 40 / 45 </p>
+        </div>
+
+    </div>
+
+    <div data-role="footer" data-position="fixed">
+        <div data-role="navbar">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services" class="ui-btn-active">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+
+<!-- PAGE 3: CONTACT -->
+<div data-role="page" id="contact">
+
+    <div data-role="header" data-position="fixed">
+        <h1>CONTACT</h1>
+    </div>
+
+    <div data-role="content">
+
+        <a href="tel:+60123456789" data-role="button" class="contact-btn" data-icon="phone">
+            Call Now
+        </a>
+
+        <a href="mailto:info@smoothfit.com" data-role="button" class="contact-btn" data-icon="mail">
+            Send Email
+        </a>
+
+        <a href="https://maps.app.goo.gl/LHo4qwAQqbwUnGLb9" 
+           data-role="button" class="contact-btn" data-icon="location">
+            View Map
+        </a>
+
+    </div>
+
+    <div data-role="footer" data-position="fixed">
+        <div data-role="navbar">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact" class="ui-btn-active">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
